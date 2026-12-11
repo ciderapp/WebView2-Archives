@@ -1,7 +1,36 @@
 {
-  "generated_at": "2026-12-10T18:28:52Z",
-  "latest": "158.0.4370.61",
+  "generated_at": "2026-12-11T00:47:29Z",
+  "latest": "159.0.4402.55",
   "releases": [
+    {
+      "version": "159.0.4402.55",
+      "tag": "159.0.4402.55",
+      "html_url": "https://github.com/ciderapp/WebView2-Archives/releases/tag/159.0.4402.55",
+      "published_at": "2026-12-11T00:47:02Z",
+      "assets": [
+        {
+          "architecture": "x86",
+          "filename": "Microsoft.WebView2.FixedVersionRuntime.159.0.4402.55.x86.cab",
+          "size": 365356247,
+          "sha256": "91814e5e5a65a6930a43765ae4b0aa2722c39ec98f73305b2e331a2db656472d",
+          "browser_download_url": "https://github.com/ciderapp/WebView2-Archives/releases/download/159.0.4402.55/Microsoft.WebView2.FixedVersionRuntime.159.0.4402.55.x86.cab"
+        },
+        {
+          "architecture": "x64",
+          "filename": "Microsoft.WebView2.FixedVersionRuntime.159.0.4402.55.x64.cab",
+          "size": 437491712,
+          "sha256": "959cd7b6a485455e48c4434c8a91d41d35d2f46412ab4c9a75def82320be3fe4",
+          "browser_download_url": "https://github.com/ciderapp/WebView2-Archives/releases/download/159.0.4402.55/Microsoft.WebView2.FixedVersionRuntime.159.0.4402.55.x64.cab"
+        },
+        {
+          "architecture": "arm64",
+          "filename": "Microsoft.WebView2.FixedVersionRuntime.159.0.4402.55.arm64.cab",
+          "size": 394208900,
+          "sha256": "41b1d54e4d9ba23f44ca6069d7fc671707a790563d6d81fed94b6bbff46250f0",
+          "browser_download_url": "https://github.com/ciderapp/WebView2-Archives/releases/download/159.0.4402.55/Microsoft.WebView2.FixedVersionRuntime.159.0.4402.55.arm64.cab"
+        }
+      ]
+    },
     {
       "version": "158.0.4370.61",
       "tag": "158.0.4370.61",
